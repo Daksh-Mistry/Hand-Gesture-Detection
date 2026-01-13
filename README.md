@@ -14,7 +14,12 @@ I dig up a bit and learned about existence of few libraries and major two that w
 
 - **MediaPipe**   
 
-    this is library from google which give raw info about pic, it detects something called *landmarks* in image and gives info about it, we need to learn and dig up into it to get our raw data
+    this is library from google which give raw info about pic, it detects something called *landmarks* in image and gives info about it, we need to learn and dig up into it to get our raw data  
+
+    <img src="Images/image.png" alt="Alt text" width="800">
+    <img src="Images/image2.png" alt="Alt text" width="300" height="300">
+    <img src="Images/image3.png" alt="Alt text" height="300"> ***landmarks***  
+    
 
 - **A git hub Project**
 
