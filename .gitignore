@@ -1,0 +1,41 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Generated datasets and trained model artifacts
+asl-detection/data/
+asl-detection/models/
+*.npz
+*.keras
+*.h5
+*.labels.json
+*.confusion.json
+
+# Environment variables & secrets
+.env
+.env.*
+
+# Logs & temporary files
+*.log
+
+# IDE / editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
